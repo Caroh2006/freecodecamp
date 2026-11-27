@@ -1,0 +1,40 @@
+<DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Survey Form</title>
+        </head>
+        <body>
+            <h1 id="title">Education Survey Form</h1>
+            <p>This survey form carries important information about your educational background.</p>
+            <form id="survey-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email-address">Email:</label>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                <label for="phone-number">Phone Number:</label>
+                <input type="tel" id="number" name="number" min="10" max="10" placeholder="123-456-7890" required>
+                <select id="dropdown" name="dropdown">
+                    <option value="">Select an option</option>
+                    <option value="high-school">High School</option>
+                    <option value="bachelor">Bachelor's Degree</option>
+                    <p>Select your highest level of education:</p>
+                    <label>
+                        <input type="radio" id="radio1" name="education" value="high-school"> High School</label>
+                    </label>
+                    <label>
+                        <input type="radio" id="radio2" name="education" value="bachelor"> Bachelor's Degree</label>
+                    </label>
+                    <p>Select your highest level of education:</p>
+                    <label>
+                        <input type="checkbox" name="education" value="high-school"> High School</label>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="education" value="bachelor"> Bachelor's Degree</label>
+                    </label>
+                </select>
+                <button type="submit">Submit</button>
+            </form>
+        </body>
+    </html>
