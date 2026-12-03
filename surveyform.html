@@ -9,22 +9,18 @@
             <h1 id="title">Education Survey Form</h1>
             <p id="description">This survey form carries important information about your educational background.</p>
            <form id="survey-form" action="https://example.com/submit" method="POST">
-    <label id="name-label" for="name">Name:</label>
-    <input type="text" id="name" name="name" placeholder="Enter your name" required>
-    
-    <label id="email-label" for="email">Email:</label>
-    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
-    
-    <label id="number-label" for="number">Phone Number:</label>
-    <input type="number" id="number" name="phone" min="10" max="10" placeholder="123-456-7890" required>
-    
+            <label id="name-label" for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            <label id="email-label" for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            <label id="number-label" for="number">Phone Number:</label>
+            <input type="number" id="number" name="phone" min="10" max="10" placeholder="123-456-7890" required>
     <!-- FIX 1: Closed </select> right after the options -->
     <select id="dropdown" name="dropdown">
         <option value="">Select an option</option>
         <option value="high-school">High School</option>
         <option value="bachelor">Bachelor's Degree</option>
     </select>
-    
     <!-- FIX 2: Removed duplicate </label> tags -->
     <p>Select your highest level of education:</p>
     <label>
@@ -33,7 +29,7 @@
     <label>
         <input type="radio" id="radio2" name="education" value="bachelor"> Bachelor's Degree
     </label>
-    
+
     <p>Select your highest level of education:</p>
     <label>
         <input type="checkbox" name="education" value="high-school"> High School

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Registration Form</title>
+    </head>
+    <body>
+        <form action="/submit-registration" method="POST">
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="full-name" required>
+            <label for="email-address">Email Address:</label>
+            <input type="email" id="email-address" name="email" placeholder="you@example.com" required>
+            <fieldset>
+                <legend>Plan Type:</legend>
+                <label for="standard">Standard Plan:</label>
+                <input type="radio" id="standard" name="plan" value="standard" checked required>
+                <label for="VIP">VIP Plan:</label>
+                <input type="radio" id="VIP" name="plan" value="VIP" checked required>
+                <label for="student">Student Plan:</label>
+                <input type="radio" id="student" name="plan" value="student" checked required>
+            </fieldset>
+
+            <label for="course">Course of Interest:</label>
+            <select id="course" name="course" required>
+                <option value="">Select a course</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Data Science">Data Science</option>
+                <option value="UI/UX Design">Design</option>
+            </select>
+
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+            <label for="terms">I agree to the terms and conditions:</label>
+            <input type="checkbox" id="terms" name="terms" required>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>
